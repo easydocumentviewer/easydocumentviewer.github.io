@@ -84,7 +84,7 @@
       Easy Document Viewer
     </div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Effective date: November 27, 2026 · Last updated: November 27, 2026</div>
+    <div class="meta">Effective date: November 27, 2026 · Last updated: November 30, 2026</div>
   </div>
 </header>
 
@@ -92,16 +92,17 @@
   <div class="wrap card">
     <div class="summary">
       <strong>In short:</strong> Easy Document Viewer opens documents and runs PDF tools <em>on your device</em>.
-      Your documents, file names and file contents never leave your phone. The app shows no ads. It loads news,
-      weather and wallpapers from the online services listed in Section 4, and, after you accept this Policy in the
-      app, sends anonymous usage statistics to our server as described in Section 5.
+      Your documents, file names and file contents never leave your phone. The app is free and shows ads from Google
+      AdMob. It loads news, weather and wallpapers from the online services listed in Section 4 and, after you
+      accept this Policy in the app, uses the advertising, push notification and install attribution partners listed
+      there and sends usage statistics to our server as described in Section 5.
     </div>
 
     <h2>1. Who we are</h2>
     <p>
       This Privacy Policy explains how the Easy Document Viewer Android app (“Easy Document Viewer”, “the app”,
       “we”, “us”) handles information. It applies to the app distributed on Google Play under the package name
-      <code>com.easydocumentviewer.tool</code>. By using the app you agree to this Policy.
+      <code>com.easydocumentviewer.tool</code>.
     </p>
 
     <h2>2. What the app does on your device</h2>
@@ -116,10 +117,24 @@
         signatures.</li>
       <li><strong>Scanning stays on the device.</strong> Camera frames are decoded on the device and are not stored
         or sent anywhere.</li>
-      <li><strong>Local data stays local.</strong> Settings, recent files, saved signatures and crash logs are stored
-        only on your device. You can clear settings, recent files, signatures and cached content at any time in the
-        app’s Settings → Clear local data. Everything, including crash logs, is deleted when you uninstall the app or
-        clear its storage in Android settings.</li>
+      <li><strong>What the app keeps on your device.</strong> Your settings, the list of recently opened files
+        (kept as short codes derived from each file’s location, with the page you last read, not as file names),
+        the city you chose for the weather, saved signatures and crash logs. After you accept this Policy it also
+        keeps the installation ID described in Section 5, the event queue of usage statistics waiting to be sent,
+        ad display and click times used to limit how often ads appear, the push topics it subscribed to, the
+        install attribution result and the cached configuration and advertising settings received from our
+        server.</li>
+      <li><strong>Clearing it.</strong> Settings → Clear local data removes your settings, recent files,
+        signatures, cached content, the event queue, the ad display and click times and the install attribution
+        result. It also withdraws your acceptance of this Policy: the app stops the Adjust SDK, deletes its push
+        token so that no more notifications are delivered, and asks you again before using these partners.
+        Everything, including crash logs and the installation ID, is deleted when you uninstall the app or clear
+        its storage in Android settings.</li>
+      <li><strong>Android backup.</strong> If backup is turned on in your device’s Android settings, Android
+        copies the app’s settings file to your Google account and to a new device you transfer to. That file holds
+        your settings, the recent-file codes and reading positions, the weather city, the ad display and click
+        times, the push topics and whether you accepted this Policy. Documents, signatures, the installation ID and the install
+        attribution result are not included. You can turn backup off in Android settings.</li>
     </ul>
 
     <h2>3. Permissions we request</h2>
@@ -143,8 +158,9 @@
         </tr>
         <tr>
           <td>Notifications</td>
-          <td>To tell you when a conversion has finished while the app is in the background. You can turn them off
-            in Android settings.</td>
+          <td>To tell you when a conversion has finished while the app is in the background, and to show reminders
+            and suggestions about the app’s document tools sent as push notifications. You can turn them off in
+            Android settings.</td>
         </tr>
         <tr>
           <td>Wallpaper</td>
@@ -152,17 +168,33 @@
         </tr>
         <tr>
           <td>Internet and network state</td>
-          <td>To load news, weather and wallpapers, check for app updates, fetch app configuration and send the
-            anonymous usage statistics described in Section 5.</td>
+          <td>To load news, weather, wallpapers and ads, check for app updates, fetch app configuration, register
+            for push notifications, measure where installs come from and send the usage statistics described in
+            Section 5.</td>
+        </tr>
+        <tr>
+          <td>Advertising ID and ad services</td>
+          <td>Added by the Google Mobile Ads and Adjust SDKs. Lets them read your device’s advertising ID and use
+            Android’s ad services (ad ID, attribution and topics) to show and measure ads and to attribute installs.
+            You can reset or delete the advertising ID in Android settings.</td>
+        </tr>
+        <tr>
+          <td>Push messages and background work</td>
+          <td>Added by Firebase Cloud Messaging and the Google Mobile Ads SDK. Lets the app receive push messages,
+            keep the device awake for a moment while one is delivered, and finish short background tasks.</td>
+        </tr>
+        <tr>
+          <td>Install referrer</td>
+          <td>Added for the Adjust SDK. Lets it ask Google Play which link or campaign, if any, led to the app being
+            installed.</td>
         </tr>
       </table>
     </div>
     <p class="muted">The app does not request access to your contacts, microphone, call logs or SMS.</p>
 
-    <h2>4. Online content services</h2>
+    <h2>4. Online content services and partners</h2>
     <p>
-      The app does not contain advertising or third-party analytics SDKs. Some features load content directly from the
-      following services. When they do, the service receives your IP address and standard request information (such
+      Some features load content directly from the following services. When they do, the service receives your IP address and standard request information (such
       as the time of the request and the app’s user agent), as any website you visit would. This is governed by each
       service’s own terms and privacy policy.
     </p>
@@ -180,6 +212,29 @@
         <a href="https://unsplash.com/privacy" rel="noopener">unsplash.com/privacy</a></li>
     </ul>
     <p>
+      After you accept this Policy in the app, it also uses the following partners. Each of them processes the data
+      described below under its own privacy policy.
+    </p>
+    <ul>
+      <li><strong>Google AdMob and Google’s consent tool</strong> (showing ads): the Google Mobile Ads SDK
+        receives your device’s advertising ID, IP address, device and app information and how you interact with
+        ads, to deliver, limit and measure ads and, where permitted, to personalise them. Where the law requires
+        it, Google’s consent form asks for your ad choices before any ad is requested; you can change them at any
+        time in the app’s Settings.
+        <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+      <li><strong>Firebase Cloud Messaging</strong> (push notifications, by Google): creates a push token for this
+        installation of the app and delivers our notifications to it. The app also subscribes the token to topics
+        for the app language and for your country, which it takes from the country code of your SIM card or, if
+        there is none, from your device’s region setting, so that notifications can be sent by language and
+        country.
+        <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a></li>
+      <li><strong>Adjust</strong> (install attribution): the Adjust SDK receives your device’s advertising ID, the
+        Google Play install referrer, IP address, device and app information and the installation ID described in
+        Section 5, to determine which ad or campaign, if any, led to the installation. Adjust reports the result
+        (network, campaign, ad group and creative names) to the app and to our server.
+        <a href="https://www.adjust.com/terms/privacy-policy/" rel="noopener">adjust.com/terms/privacy-policy</a></li>
+    </ul>
+    <p>
       Links that you choose to open in your browser or in Google Play are handled by those apps and services.
     </p>
 
@@ -189,15 +244,25 @@
       documents through the app.
     </p>
     <ul>
-      <li><strong>Anonymous usage statistics.</strong> After you accept this Policy in the app, it records anonymous
-        events about how features are used (for example, “opened PDF tools”) and uploads them to our server together
-        with a randomly generated installation ID, the app version, the Android version, the device model and the
-        app language. We use them only to understand and improve the app. They never contain document content or
-        file names, and the installation ID is not linked to your identity; clearing the app’s storage in Android
-        settings or reinstalling the app creates a new one.</li>
+      <li><strong>Usage statistics.</strong> After you accept this Policy in the app, it records events about how
+        features and ads are used (for example, “opened PDF tools” or “an ad was shown”) and uploads them to our
+        server together with a randomly generated installation ID, the app version, the Android version, the
+        device model and the app language. Each event also carries the attributed network name (see “Install
+        attribution” below), the experiment group this installation is in, if any, and the configuration version
+        numbers the app is using. We use them only to understand and improve the app. They never contain document
+        content or file names, and the installation ID is not linked to your name or account; clearing the app’s
+        storage in Android settings or reinstalling the app creates a new one.</li>
+      <li><strong>Push notification registration.</strong> After you accept this Policy, the app sends our server
+        the installation ID, the Firebase push token, your device’s time zone, the app language and the platform
+        (Android), so that we can send notifications in your language at a suitable local time.</li>
+      <li><strong>Install attribution.</strong> Our server receives from Adjust the installation ID together with
+        the network, campaign, ad group and creative names the installation is attributed to. After you accept
+        this Policy, the app sends the same names and the installation ID, together with the app version, when it
+        fetches its advertising settings and configuration, so that we can set how often ads appear, compare
+        settings between groups of installations and choose which content to show.</li>
       <li><strong>Update checks and configuration.</strong> The app asks our server whether a newer version is
-        available (sending the app version and platform) and fetches its configuration. These requests contain no
-        personal information.</li>
+        available (sending the app version, platform and app language) and fetches its configuration. Before you
+        accept this Policy these requests contain only the app version, platform and app language.</li>
       <li><strong>Feedback.</strong> If you contact us by email (for example via “Feedback” in the app), we receive
         your email address and the content of your message. We use it only to respond to you and keep it only as long
         as needed for that purpose.</li>
@@ -205,23 +270,30 @@
 
     <h2>6. Users in the EEA, UK and Switzerland</h2>
     <p>
-      If you are located in the European Economic Area, the United Kingdom or Switzerland, we process the usage
-      statistics described in Section 5 on the basis of our legitimate interest in understanding how the app is used
-      and improving it. The statistics contain no document content, no file names and no information that identifies
-      you directly. You can object at any time by contacting us (Section 11); you can also stop all collection by
-      uninstalling the app or clearing its storage in Android settings, which also resets the installation ID.
+      If you are located in the European Economic Area, the United Kingdom or Switzerland, ads are requested, and
+      the advertising ID is used for advertising, only in line with the choices you make in Google’s consent form;
+      you can withdraw or change that consent at any time in the app’s Settings. We process the usage statistics,
+      push registration and install attribution described in Sections 4 and 5 on the basis of our legitimate
+      interest in operating the app, understanding how it is used and how people find it, and improving it. This
+      information contains no document content, no file names and no information that identifies you directly. You
+      can object at any time by contacting us (Section 11); you can also withdraw your acceptance in the app’s
+      Settings → Clear local data, or stop all collection by uninstalling the app or clearing its storage in
+      Android settings, which also resets the installation ID. Our partners may process
+      data outside your country, including in the United States.
     </p>
     <p>
       Depending on where you live, you may have the right to access, correct, delete or restrict the processing of
       your personal data, to object to processing, to data portability, and to lodge a complaint with your local data
-      protection authority. Because statistics are tied only to a random installation ID, we usually cannot link
-      them to you; contact us and we will help with your request.
+      protection authority. Because this information is tied only to a random installation ID, we usually cannot link
+      it to you; contact us and we will help with your request.
     </p>
 
     <h2>7. Users in the United States</h2>
     <p>
-      We do not sell personal information and do not share it for targeted advertising. The app contains no ads and
-      does not use an advertising ID.
+      We do not sell personal information for money. The app shows ads, and our advertising and attribution
+      partners use your device’s advertising ID; under some US state laws this may count as “sharing” personal
+      information for targeted advertising. You can opt out through the privacy options in the app’s Settings,
+      which are shown where they apply, and by resetting or deleting the advertising ID in Android settings.
     </p>
 
     <h2>8. Children’s privacy</h2>
@@ -233,8 +305,8 @@
 
     <h2>9. Data retention and security</h2>
     <p>
-      Since your documents never leave your device, we do not retain them. Anonymous usage statistics are kept only as
-      long as needed to analyse and improve the app. The app’s requests to our server and to the services in
+      Since your documents never leave your device, we do not retain them. Usage statistics, push registrations and attribution results
+      are kept only as long as needed to operate, analyse and improve the app. The app’s requests to our server and to the services in
       Section 4 use encrypted connections (HTTPS). We take reasonable measures to protect the limited information we handle, but no method of
       transmission or storage is completely secure.
     </p>
