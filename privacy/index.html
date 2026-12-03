@@ -84,7 +84,7 @@
       Easy Document Viewer
     </div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Effective date: November 27, 2026 · Last updated: December 1, 2026</div>
+    <div class="meta">Effective date: November 27, 2026 · Last updated: December 3, 2026</div>
   </div>
 </header>
 
@@ -117,24 +117,42 @@
         signatures.</li>
       <li><strong>Scanning stays on the device.</strong> Camera frames are decoded on the device and are not stored
         or sent anywhere.</li>
+      <li><strong>Reminders about new documents and bad weather tomorrow.</strong> After you accept this Policy, the
+        app checks whether there is something worth telling you when its background task runs (about every six
+        hours, when the device is online), when a push notification arrives while the app is running, and when you
+        unlock your phone while the app is still running in the background. If you gave it all files access and
+        new-document reminders are on, it compares the list of documents found on the device with the list at the
+        previous check or when you last left the app, at most once an hour, and can remind you of new documents;
+        this comparison happens on the device and the file list never leaves it. If a weather city is saved and
+        weather reminders are on, once each evening between 18:00 and 22:00 it asks Open-Meteo for tomorrow’s
+        forecast for that city (trying again later that evening if the request fails) and can remind you of rain,
+        snow or thunderstorms. It shows at most two reminders a day and none between 22:00 and 08:00. The two kinds
+        of reminders are separate notification categories in Android settings, so you can turn either one off; the
+        app then also stops the matching check. On the lock screen a new-document reminder shows only how many
+        documents were found, not their names.</li>
       <li><strong>What the app keeps on your device.</strong> Your settings, the list of recently opened files
         (kept as short codes derived from each file’s location, with the page you last read, not as file names),
-        the city you chose for the weather, saved signatures and crash logs. After you accept this Policy it also
+        the weather city with its coordinates (your approximate location, if you used your location on the
+        weather page), the last downloaded forecast, saved signatures and crash logs. After you accept this Policy it also
         keeps the installation ID described in Section 5, the event queue of usage statistics waiting to be sent,
         ad display and click times used to limit how often ads appear, the push topics it subscribed to, the
-        install attribution result and the cached configuration and advertising settings received from our
-        server.</li>
+        install attribution result, the cached configuration and advertising settings received from our
+        server, and the reminder records (when reminders were shown in the last seven days, when one was last opened,
+        how many in a row were dismissed, when the last checks ran, reminders waiting to be shown — for new
+        documents the number found and the file name of the newest one, for the weather the city name, the kind
+        of weather and tomorrow’s temperatures — and short codes for the documents found at the last check).</li>
       <li><strong>Clearing it.</strong> Settings → Clear local data removes your settings, recent files,
-        signatures, cached content, the event queue, the ad display and click times and the install attribution
-        result. It also withdraws your acceptance of this Policy: the app stops the Adjust SDK, deletes its push
+        signatures, cached content, the event queue, the ad display and click times, the install attribution
+        result and the reminder records. It also withdraws your acceptance of this Policy: the app stops the Adjust SDK, deletes its push
         token so that no more notifications are delivered, and asks you again before using these partners.
         Everything, including crash logs and the installation ID, is deleted when you uninstall the app or clear
         its storage in Android settings.</li>
       <li><strong>Android backup.</strong> If backup is turned on in your device’s Android settings, Android
         copies the app’s settings file to your Google account and to a new device you transfer to. That file holds
-        your settings, the recent-file codes and reading positions, the weather city, the ad display and click
-        times, the push topics and whether you accepted this Policy. Documents, signatures, the installation ID and the install
-        attribution result are not included. You can turn backup off in Android settings.</li>
+        your settings, the recent-file codes and reading positions, the weather city with its coordinates and its
+        last downloaded forecast, the ad display and click
+        times, the push topics and whether you accepted this Policy. Documents, signatures, the installation ID, the install
+        attribution result and the reminder records are not included. You can turn backup off in Android settings.</li>
     </ul>
 
     <h2>3. Permissions we request</h2>
@@ -152,14 +170,16 @@
         </tr>
         <tr>
           <td>Location<br><span class="muted">(approximate only)</span></td>
-          <td>Only to show the weather for where you are. The coordinates are sent to the weather service and to your
-            device’s geocoding service to look up the city name (Section 4), and are not stored by us. You can search
-            for a city instead.</td>
+          <td>To show the weather for where you are. The approximate coordinates are sent to the weather service and
+            to your device’s geocoding service to look up the city name (Section 4). They are saved on your device as
+            your weather city and, if weather reminders are on, sent to the weather service each evening for
+            tomorrow’s forecast. They are never sent to our server. You can search for a city instead.</td>
         </tr>
         <tr>
           <td>Notifications</td>
-          <td>To tell you when a conversion has finished while the app is in the background, and to show reminders
-            and suggestions about the app’s document tools sent as push notifications. You can turn them off in
+          <td>To tell you when a conversion has finished while the app is in the background, to remind you of new
+            documents and bad weather tomorrow, and to show reminders and suggestions about the app’s document tools
+            sent as push notifications. You can turn them off in
             Android settings.</td>
         </tr>
         <tr>
@@ -180,7 +200,8 @@
         </tr>
         <tr>
           <td>Push messages and background work</td>
-          <td>Added by Firebase Cloud Messaging and the Google Mobile Ads SDK. Lets the app receive push messages,
+          <td>Added by Firebase Cloud Messaging, the Google Mobile Ads SDK and Android’s WorkManager library, which the app
+            also uses for the reminder checks. Lets the app receive push messages,
             keep the device awake for a moment while one is delivered, and finish short background tasks.</td>
         </tr>
         <tr>
@@ -200,7 +221,9 @@
     </p>
     <ul>
       <li><strong>Open-Meteo</strong> (weather forecasts and city search): receives the approximate
-        coordinates of your location, or the city name you search for.
+        coordinates of your location, the city name you search for, or, for the evening weather reminder, the
+        coordinates of your saved weather city (your approximate location, if you used your location on the
+        weather page), requested in the background.
         <a href="https://open-meteo.com/en/terms" rel="noopener">open-meteo.com/en/terms</a></li>
       <li><strong>Your device’s geocoding service</strong> (city name for the current location): the app uses
         Android’s built-in geocoder, which on most devices is provided online by Google and receives the coordinates.
@@ -252,12 +275,16 @@
         server together with a randomly generated installation ID, the app version, the Android version, the
         device model and the app language. Each event also carries the attributed network name (see “Install
         attribution” below), the experiment group this installation is in, if any, and the configuration version
-        numbers the app is using. We use them only to understand and improve the app. They never contain document
+        numbers the app is using. Events about reminders say only which kind of reminder (new documents or
+        weather) was found, shown, opened or dismissed and, for a shown reminder, whether a background check, a
+        push notification or unlocking the phone triggered it; they never contain file names, the number of
+        documents, the city or the forecast. We use them only to understand and improve the app. They never contain document
         content or file names, or your location or the city you chose for the weather, and the installation ID is not linked to your name or account; clearing the app’s
         storage in Android settings or reinstalling the app creates a new one.</li>
       <li><strong>Push notification registration.</strong> After you accept this Policy, the app sends our server
         the installation ID, the Firebase push token, your device’s time zone, the app language and the platform
-        (Android), so that we can send notifications in your language at a suitable local time.</li>
+        (Android), so that we can send notifications in your language at a suitable local time. It sends them again
+        when any of them changes and otherwise about once a day, including from the background check.</li>
       <li><strong>Install attribution.</strong> Our server receives from Adjust the installation ID together with
         the network, campaign, ad group and creative names the installation is attributed to. After you accept
         this Policy, the app sends the same names and the installation ID, together with the app version, when it
