@@ -130,6 +130,11 @@
         of reminders are separate notification categories in Android settings, so you can turn either one off; the
         app then also stops the matching check. On the lock screen a new-document reminder shows only how many
         documents were found, not their names.</li>
+      <li><strong>Optional home screen.</strong> If you choose to make Easy Document Viewer your default home app
+        in Android, it shows the apps you can launch in your current user profile. The list of launchable apps and
+        your app searches stay on your device. Continue Reading uses the recent-file history the app already keeps
+        on your device; the home screen does not display file names or thumbnails. It does not show ads. You can
+        select Switch Default Home App from that screen to return to your previous home app in Android settings.</li>
       <li><strong>What the app keeps on your device.</strong> Your settings, the list of recently opened files
         (kept as short codes derived from each file’s location, with the page you last read, not as file names),
         the weather city with its coordinates (your approximate location, if you used your location on the
@@ -278,7 +283,10 @@
         numbers the app is using. Events about reminders say only which kind of reminder (new documents or
         weather) was found, shown, opened or dismissed and, for a shown reminder, whether a background check, a
         push notification or unlocking the phone triggered it; they never contain file names, the number of
-        documents, the city or the forecast. Events about ads say where in the app the ad was placed, which ad
+        documents, the city or the forecast. A home-screen usage event only says which desktop entry was tapped (a recent
+        document, the document list, weather, news, wallpapers, scanning, the flashlight, or the default-Home
+        settings) and, when an app was opened from the desktop, that an app was opened; it never says which app,
+        which document or what was searched. Events about ads say where in the app the ad was placed, which ad
         unit and ad network served it, how long it took to load, or why it failed to load or display, the
         revenue the ad network reported for it, whether, as measured by the app, it stayed visible for about one
         second (two seconds for video in ad cards), where on the ad it was tapped (as a position relative to the
